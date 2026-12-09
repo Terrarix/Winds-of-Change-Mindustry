@@ -22,10 +22,6 @@ drillPower: -1
 itemCapacity: 15
 turnCursor: true
 drawItems: true
-allowLegStep: true
-legCount: 2
-legLength: 20.0
-legPairOffset: 0.5
 weapons: [
     {
     x: 0.5
