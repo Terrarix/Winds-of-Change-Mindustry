@@ -1,5 +1,5 @@
 type: SingleBlockProducer
-size: 4
+size: 3
 localizedName: Weaving Ammo Factory
 description: ...
 result: weaving-ammo

@@ -1,5 +1,5 @@
 type: SingleBlockProducer
-size: 4
+size: 3
 localizedName: Orbital Strike Ammo Constructor
 description: LOG: #4839C *TEST 32: SUCCESS* *DESTRUCTION LEVEL: 97%* *TERMINATING LOG*
 result: orbital-strike-ammo-untargeted

@@ -1,5 +1,5 @@
 type: SingleBlockProducer
-size: 4
+size: 3
 localizedName: Fragmentation Swarmer Ammo Factory
 description: Makes Fragmentation Swarmer ammo.
 result: fragmentation-swarmer-ammo

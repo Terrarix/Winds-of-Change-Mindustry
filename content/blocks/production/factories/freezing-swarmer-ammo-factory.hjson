@@ -1,5 +1,5 @@
 type: SingleBlockProducer
-size: 4
+size: 3
 localizedName: Freezing Swarmer Ammo Factory
 description: Makes Freezing Swarmer ammo.
 result: freezing-swarmer-ammo
