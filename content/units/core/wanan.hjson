@@ -30,7 +30,8 @@ weapons: [
         speed: 8
         damage: 1
         hitSize: 6
-        healAmount: 50
+        healPercent: 10
+        buildingDamageMultiplier: 0.001
     }
     shoot: {
         shots: 4
