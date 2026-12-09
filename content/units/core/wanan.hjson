@@ -40,6 +40,7 @@ weapons: [
     outlineColor: 357278
     alternate: true
     mirror: true
+    rotate: true
     reload: 30
     }
 ]
