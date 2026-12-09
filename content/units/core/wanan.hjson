@@ -23,7 +23,7 @@ legPairOffset: 0.5
 weapons: [
     {
     name: healer-drone
-    x: 10
+    x: 15
     bullet: {
         type: BasicBulletType
         lifetime: 80
