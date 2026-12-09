@@ -1,7 +1,6 @@
 #These are considered blocks currently for functionality purposes
 #DO NOT CHANGE THESE TO ITEMS
 type: wall
-localizedName: Orbital Strike Ammo [UNTARGETED]
 size: 1
 health: 2500
 requirements: [
