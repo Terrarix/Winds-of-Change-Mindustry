@@ -18,12 +18,12 @@ turnCursor: true
 drawItems: true
 allowLegStep: true
 legCount: 4
-legLength: 20.0
+legLength: 10.0
 legPairOffset: 0.5
 weapons: [
     {
     name: healer-drone
-    x: 1
+    x: 10
     bullet: {
         type: BasicBulletType
         lifetime: 80
