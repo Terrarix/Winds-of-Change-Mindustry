@@ -1,6 +1,6 @@
 type: HeatCrafter
 size: 5
-localizedName: Reassembler
+localizedName: Absolute Melter
 description: Turns nickel into slag by superheating water.
 hasPower: true
 craftTime: 50
