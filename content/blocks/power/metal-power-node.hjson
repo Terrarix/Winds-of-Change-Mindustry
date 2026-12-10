@@ -11,5 +11,4 @@ category: power
 laserRange: 8
 maxNodes: 999999999
 autolink: true
-laserScale: 0.1
 research: nickel-power-node

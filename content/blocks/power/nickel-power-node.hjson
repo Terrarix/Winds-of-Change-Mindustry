@@ -10,4 +10,3 @@ category: power
 laserRange: 5
 maxNodes: 999999999
 autolink: true
-laserScale: 0.1
