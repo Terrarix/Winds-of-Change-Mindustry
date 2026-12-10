@@ -16,9 +16,4 @@ requirements: [
   engine/100
   cadmium/4000
 ]
-research: {
-  planet: icronis
-  root: true
-  name: Icronis
-  requiresUnlock: false
-}
+research: core-scout

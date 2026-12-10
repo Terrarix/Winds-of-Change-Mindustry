@@ -19,9 +19,4 @@ requirements: [
   electric-alloy/800
   insulated-wire/200
 ]
-research: {
-  planet: icronis
-  root: true
-  name: Icronis
-  requiresUnlock: false
-}
+research: core-engineer
