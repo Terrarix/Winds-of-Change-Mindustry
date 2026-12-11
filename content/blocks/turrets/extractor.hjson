@@ -1,0 +1,32 @@
+type: Turret
+size: 2
+category: turret
+localizedName: Extractor
+description: Medium ranged powerful heat based turret, innacurate. Can be superheated with a heat max of 50.0.
+requirements: [
+  steel/300
+  gear/20
+  nickel/200
+  insulated-wire/20
+]
+range: 200
+inaccuracy: 10
+reload: 30
+heatRequirement: 10.0
+maxHeatEfficiency: 5.0
+shootType: {
+    type: BasicBulletType
+    lifetime: 20
+    speed: 2.0
+    damage: 40
+    pierce: true
+    status: burning
+    fragBullet: {
+      type: FireBulletType
+      lifetime: 5
+      speed: 5
+      damage: 10
+      fragVelocityMin: 0.2
+      fragVelocityMax: 2
+    }
+}

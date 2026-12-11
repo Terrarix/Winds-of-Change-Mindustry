@@ -13,7 +13,7 @@ heatRequirement: 20.0
 maxHeatEfficiency: 1.0
 shootType: {
     type: FireBulletType
-    lifetime: 10
+    lifetime: 30
     speed: 10
     damage: 5
     hitSize: 4
